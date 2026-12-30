@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "GGG",
+    "ICI",
+    "BFB"
+  ],
+  "key": {
+    "C": {
+      "item": "signalworks:circuit_board"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    },
+    "B": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "result": {
+    "id": "signalworks:computer",
+    "count": 1
+  }
+}

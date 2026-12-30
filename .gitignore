@@ -1,0 +1,13 @@
+/.gradle/
+/build/
+/run/
+/releases/
+/reference-mods/
+/.idea/
+/.vscode/
+*.iml
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log

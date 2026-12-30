@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mixins]]
+config="signalworks.mixins.json"
+
+[[mods]]
+modId="signalworks"
+version="0.5.2"
+displayName="Create: Signalworks"
+displayURL="https://github.com/creeper349/Create-Signalworks"
+description='''
+Fiber and radio networks, cameras, smart devices and industrial automation for Create: Electro Energetics.
+'''
+
+[[dependencies.signalworks]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.249,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.signalworks]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.signalworks]]
+modId="create"
+type="required"
+versionRange="[6.0.9,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.signalworks]]
+modId="electroenergetics"
+type="required"
+versionRange="[1.21.1-1.1.1,)"
+ordering="AFTER"
+side="BOTH"

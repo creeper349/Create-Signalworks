@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "IBI",
+    "DCD",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "D": {
+      "item": "signalworks:data_drive"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    }
+  },
+  "result": {
+    "id": "signalworks:data_rack",
+    "count": 1
+  }
+}

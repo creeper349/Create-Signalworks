@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "RXB",
+    "IDI",
+    "PAP"
+  ],
+  "key": {
+    "R": {
+      "item": "signalworks:radio_card"
+    },
+    "X": {
+      "item": "signalworks:camera_module"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "A": {
+      "item": "signalworks:battery_pack"
+    }
+  },
+  "result": {
+    "id": "signalworks:robot",
+    "count": 1
+  }
+}

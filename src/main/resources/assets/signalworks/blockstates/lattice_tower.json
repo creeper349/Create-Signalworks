@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "signalworks:block/lattice_tower"
+    }
+  }
+}

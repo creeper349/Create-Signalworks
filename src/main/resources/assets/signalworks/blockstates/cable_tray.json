@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "signalworks:block/cable_tray",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "signalworks:block/cable_tray",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "signalworks:block/cable_tray",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "signalworks:block/cable_tray",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "NCN",
+    "WFW",
+    "NCN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "W": {
+      "item": "electroenergetics:insulated_wire"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    }
+  },
+  "result": {
+    "id": "signalworks:conduit_reel",
+    "count": 1
+  }
+}

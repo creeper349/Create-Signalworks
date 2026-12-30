@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " N ",
+    "TLT",
+    " N "
+  ],
+  "key": {
+    "L": {
+      "item": "signalworks:concrete_shaft"
+    },
+    "T": {
+      "item": "create:iron_sheet"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "signalworks:band_clamp",
+    "count": 1
+  }
+}

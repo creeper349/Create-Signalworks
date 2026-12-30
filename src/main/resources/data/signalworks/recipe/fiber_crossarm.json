@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "FIF",
+    "NLN"
+  ],
+  "key": {
+    "L": {
+      "item": "signalworks:concrete_shaft"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    }
+  },
+  "result": {
+    "id": "signalworks:fiber_crossarm",
+    "count": 1
+  }
+}

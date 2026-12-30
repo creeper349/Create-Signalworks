@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CGC",
+    "IRI",
+    "CBC"
+  ],
+  "key": {
+    "R": {
+      "item": "signalworks:radio_card"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "I": {
+      "item": "create:iron_sheet"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "id": "signalworks:handset",
+    "count": 1
+  }
+}

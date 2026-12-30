@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " C ",
+    "BRB",
+    "ISI"
+  ],
+  "key": {
+    "R": {
+      "item": "signalworks:radio_card"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "signalworks:base_station"
+    }
+  },
+  "result": {
+    "id": "signalworks:base_station_medium",
+    "count": 1
+  }
+}

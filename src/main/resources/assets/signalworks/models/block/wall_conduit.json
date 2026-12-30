@@ -1,0 +1,147 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "textures": {
+    "polymer": "signalworks:block/polymer",
+    "ivory": "signalworks:block/ivory",
+    "particle": "signalworks:block/steel"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        14
+      ],
+      "to": [
+        10,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#polymer",
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#polymer",
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#polymer",
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#polymer",
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#polymer",
+          "uv": [
+            6,
+            7,
+            10,
+            9
+          ]
+        },
+        "down": {
+          "texture": "#polymer",
+          "uv": [
+            6,
+            7,
+            10,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        0,
+        13
+      ],
+      "to": [
+        9.5,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ivory",
+          "uv": [
+            6,
+            0,
+            9.0,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#ivory",
+          "uv": [
+            7,
+            0,
+            8,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#ivory",
+          "uv": [
+            6,
+            0,
+            9.0,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#ivory",
+          "uv": [
+            7,
+            0,
+            8,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#ivory",
+          "uv": [
+            6,
+            7,
+            9.0,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#ivory",
+          "uv": [
+            6,
+            7,
+            9.0,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

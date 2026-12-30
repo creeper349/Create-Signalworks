@@ -1,0 +1,224 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "textures": {
+    "zinc": "signalworks:block/zinc",
+    "deep_zinc": "signalworks:block/deep_zinc",
+    "particle": "signalworks:block/zinc"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        3,
+        14
+      ],
+      "to": [
+        10,
+        15,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#zinc",
+          "uv": [
+            6,
+            2,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            2,
+            9,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#zinc",
+          "uv": [
+            6,
+            2,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            2,
+            9,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#zinc",
+          "uv": [
+            6,
+            7,
+            10,
+            9
+          ]
+        },
+        "down": {
+          "texture": "#zinc",
+          "uv": [
+            6,
+            7,
+            10,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        13,
+        0
+      ],
+      "to": [
+        9,
+        15,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#deep_zinc",
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#deep_zinc",
+          "uv": [
+            1,
+            7,
+            15,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#deep_zinc",
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#deep_zinc",
+          "uv": [
+            1,
+            7,
+            15,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#deep_zinc",
+          "uv": [
+            7,
+            1,
+            9,
+            15
+          ]
+        },
+        "down": {
+          "texture": "#deep_zinc",
+          "uv": [
+            7,
+            1,
+            9,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        8
+      ],
+      "to": [
+        8.6,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            1,
+            8.2,
+            15
+          ]
+        },
+        "east": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            1,
+            8,
+            15
+          ]
+        },
+        "south": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            1,
+            8.2,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            1,
+            8,
+            15
+          ]
+        },
+        "up": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            7,
+            8.2,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#zinc",
+          "uv": [
+            7,
+            7,
+            8.2,
+            8
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          9,
+          8.5
+        ],
+        "axis": "x",
+        "angle": -45
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PPP",
+    "TIT",
+    " A "
+  ],
+  "key": {
+    "P": {
+      "item": "signalworks:pin_insulator"
+    },
+    "A": {
+      "item": "minecraft:iron_bars"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "T": {
+      "item": "create:iron_sheet"
+    }
+  },
+  "result": {
+    "id": "signalworks:three_phase_arm",
+    "count": 1
+  }
+}

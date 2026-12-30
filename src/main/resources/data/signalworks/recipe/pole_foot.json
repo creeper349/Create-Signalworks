@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " L ",
+    "AYA",
+    "SSS"
+  ],
+  "key": {
+    "Y": {
+      "item": "minecraft:yellow_dye"
+    },
+    "L": {
+      "item": "signalworks:concrete_shaft"
+    },
+    "A": {
+      "item": "minecraft:iron_bars"
+    },
+    "S": {
+      "item": "minecraft:smooth_stone"
+    }
+  },
+  "result": {
+    "id": "signalworks:pole_foot",
+    "count": 2
+  }
+}

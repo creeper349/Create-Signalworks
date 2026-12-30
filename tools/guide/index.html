@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光网科技馆 · 信号工坊 __VERSION__</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#tour" aria-label="光网科技馆首页">
+    <svg viewBox="0 0 42 39" width="42" height="39" aria-hidden="true">
+      <path d="M37 5H9V18H34V32H5" fill="none" stroke="#77e1ca" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M5 10V4H34M38 27V34H8" fill="none" stroke="#273d3d" stroke-width="2"/>
+      <path d="M33 1h8v8h-8zM1 28h8v8H1z" fill="#f3bf79"/>
+    </svg>
+    <span>信号工坊<small>SIGNALWORKS　 __VERSION__</small></span>
+  </a>
+  <nav aria-label="目录">
+    <a href="#tour">展馆导览</a>
+    <a href="#compare">镜头对照</a>
+    <a href="#proof">联调实录</a>
+    <a href="#play">进入存档</a>
+  </nav>
+</header>
+<main>
+<section id="tour">
+  <div class="top">
+    <div><p class="eyebrow">MINECRAFT　 1.21.1　 /　 NEOFORGE</p>
+    <h1>光网科技馆</h1></div>
+    <p class="sub">56 种展品方块　·　六个展区　·　七处监控机位</p>
+  </div>
+  <div class="tourGrid">
+    <div class="frames">
+      <figure id="hero">
+        <a id="openImage" href="hall/01-arrival.png" target="_blank" rel="noopener">
+          <img id="photo" src="hall/01-arrival.png" width="1920" height="1080" alt="科技馆正门">
+        </a>
+      </figure>
+      <div id="frameControls">
+        <div><span class="counter" id="counter"></span><span id="caption" aria-live="polite"></span></div>
+        <div class="stepper">
+          <a id="original" href="hall/01-arrival.png" target="_blank" rel="noopener">原图 ↗</a>
+          <button id="back" aria-label="上一张">←</button>
+          <button id="next" aria-label="下一张">→</button>
+        </div>
+      </div>
+      <div id="strip" aria-label="当前展区照片"></div>
+    </div>
+    <aside aria-label="选择展区">
+      <div>
+        <div class="marker"><span id="code"></span><span id="location"></span></div>
+        <h2 id="room"></h2>
+        <p id="explain"></p>
+        <p class="try" id="hint"></p>
+      </div>
+      <div id="routes"></div>
+    </aside>
+  </div>
+</section>
+<section id="compare">
+  <p class="eyebrow">01　 /　 CAMERA LAB</p>
+  <div class="top">
+    <h2>站在镜头的位置</h2>
+    <div class="choices" id="scenes" aria-label="对照场景"></div>
+  </div>
+  <p class="intro">左边是玩家站在镜头光心时的游戏截图，右边是玩家离开后从终端拍下的原图。拖动竖线，或用方向键逐步比较。两张图的取景参数相同，拍摄时间不同。</p>
+  <div id="compareView">
+    <img id="lensShot" width="1920" height="1080" alt="远程摄像头拍照原图">
+    <img id="playerShot" width="1920" height="1080" alt="玩家在同一坐标拍摄的截图">
+    <span class="leftTag">玩家视角</span><span class="rightTag">远程镜头</span>
+    <div id="rule" aria-hidden="true"><span>↔</span></div>
+    <input id="slide" type="range" min="0" max="1000" value="500" aria-label="拖动调整玩家视角和远程镜头的分界线">
+  </div>
+  <div class="comparison">
+    <p id="compareInfo" aria-live="polite"></p>
+    <div class="links">
+      <a target="_blank" rel="noopener" id="openLeft">玩家原图 ↗</a>
+      <a target="_blank" rel="noopener" id="openRight">镜头原图 ↗</a>
+      <a target="_blank" rel="noopener" id="openFeed">终端界面 ↗</a>
+    </div>
+  </div>
+</section>
+<section id="proof">
+  <p class="eyebrow">02　 /　 FIELD NOTES</p>
+  <div class="top">
+    <h2>联调实录</h2>
+    <div class="choices" id="filter" aria-label="筛选截图"></div>
+  </div>
+  <p class="intro">这些图片来自启动后的游戏客户端。点击图片查看原始 PNG。测试读数、设备参数和操作说明也可以在随包文件里查阅。</p>
+  <div class="tiles" id="tiles"></div>
+</section>
+<section id="play">
+  <p class="eyebrow">03　 /　 YOUR VISIT</p>
+  <h2>从正门出发</h2>
+  <ol>
+    <li><b>准备实例</b>在 Minecraft 1.21.1 的 NeoForge 实例里安装 Create、Create Electro Energetics 和信号工坊 __VERSION__。本次使用 NeoForge 21.1.249、Create 6.0.9、CEE 1.1.1。</li>
+    <li><b>载入存档</b>把展示包内的 <code>Signalworks __VERSION__</code> 文件夹放进该实例的 <code>saves</code>。单人游戏中选择「信号工坊 | 光网科技馆 0.5」。</li>
+    <li><b>试用导览机</b>选第 1 格，对空右击，打开「设备」，搜索 C07，点「查看」。按 F 看全屏。第 2 格是导览书，第 3 格是西馆访客证。</li>
+  </ol>
+  <div class="links"><a href="README.html">设备手册 ↗</a><a href="docs/Exhibition.html">参观手册 ↗</a><a href="docs/Ponder.html">思索图解 ↗</a><a href="docs/Robots.html">Python 接口 ↗</a><a href="docs/Benchmarks.html">三相与性能 ↗</a><a href="logs/visit.txt">实测日志 ↗</a></div>
+</section>
+</main>
+<footer><span>信号工坊　 /　 SIGNALWORKS __VERSION__</span><a href="#tour">回到展馆 ↑</a></footer>
+<script src="guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "textures": {
+    "particle": "signalworks:block/steel",
+    "mount": "signalworks:block/contact_mount",
+    "optic": "signalworks:block/contact_optic",
+    "polymer": "signalworks:block/polymer"
+  },
+  "elements": [
+    {
+      "from": [
+        2.4,
+        9.6,
+        14.4
+      ],
+      "to": [
+        4.6,
+        11.6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mount",
+          "uv": [
+            6,
+            7,
+            8.2,
+            9.0
+          ]
+        },
+        "east": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.6,
+            9.0
+          ]
+        },
+        "south": {
+          "texture": "#mount",
+          "uv": [
+            6,
+            7,
+            8.2,
+            9.0
+          ]
+        },
+        "west": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.6,
+            9.0
+          ]
+        },
+        "up": {
+          "texture": "#mount",
+          "uv": [
+            6,
+            7,
+            8.2,
+            8.6
+          ]
+        },
+        "down": {
+          "texture": "#mount",
+          "uv": [
+            6,
+            7,
+            8.2,
+            8.6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        9.6,
+        10.55
+      ],
+      "to": [
+        4.5,
+        11.6,
+        14.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#optic",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "east": {
+          "texture": "#polymer",
+          "uv": [
+            6,
+            7,
+            9.85,
+            9.0
+          ]
+        },
+        "south": {
+          "texture": "#polymer",
+          "uv": [
+            7,
+            7,
+            9.0,
+            9.0
+          ]
+        },
+        "west": {
+          "texture": "#polymer",
+          "uv": [
+            6,
+            7,
+            9.85,
+            9.0
+          ]
+        },
+        "up": {
+          "texture": "#polymer",
+          "uv": [
+            7,
+            6,
+            9.0,
+            9.85
+          ]
+        },
+        "down": {
+          "texture": "#polymer",
+          "uv": [
+            7,
+            6,
+            9.0,
+            9.85
+          ]
+        }
+      }
+    }
+  ]
+}

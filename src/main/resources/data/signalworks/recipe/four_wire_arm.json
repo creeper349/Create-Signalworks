@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PPP",
+    "TPT",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "signalworks:concrete_shaft"
+    },
+    "P": {
+      "item": "signalworks:pin_insulator"
+    },
+    "T": {
+      "item": "create:iron_sheet"
+    }
+  },
+  "result": {
+    "id": "signalworks:four_wire_arm",
+    "count": 1
+  }
+}

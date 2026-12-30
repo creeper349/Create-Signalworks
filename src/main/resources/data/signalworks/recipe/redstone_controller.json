@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "RBR",
+    "IFI"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "signalworks:redstone_controller",
+    "count": 1
+  }
+}

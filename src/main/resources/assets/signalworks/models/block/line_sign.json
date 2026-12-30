@@ -1,0 +1,79 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "textures": {
+    "deep_zinc": "signalworks:block/deep_zinc",
+    "particle": "signalworks:block/zinc",
+    "warning": "signalworks:block/line_warning"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        4,
+        15
+      ],
+      "to": [
+        14,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#warning",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            8.0
+          ]
+        },
+        "east": {
+          "texture": "#deep_zinc",
+          "uv": [
+            7,
+            4,
+            8,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#deep_zinc",
+          "uv": [
+            2,
+            4,
+            14,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#deep_zinc",
+          "uv": [
+            7,
+            4,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#deep_zinc",
+          "uv": [
+            2,
+            7,
+            14,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#deep_zinc",
+          "uv": [
+            2,
+            7,
+            14,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

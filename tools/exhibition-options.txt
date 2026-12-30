@@ -1,0 +1,11 @@
+version:3955
+lang:zh_cn
+guiScale:3
+renderDistance:10
+simulationDistance:7
+fov:0.0
+gamma:0.5
+pauseOnLostFocus:false
+graphicsMode:1
+resourcePacks:["mod_resources","mod/signalworks:resourcepacks/distribution"]
+incompatibleResourcePacks:[]

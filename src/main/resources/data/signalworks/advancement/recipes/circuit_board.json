@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:copper_ingot"
+          }
+        ]
+      }
+    },
+    "unlocked": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "signalworks:circuit_board"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_material",
+      "unlocked"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "signalworks:circuit_board"
+    ]
+  }
+}

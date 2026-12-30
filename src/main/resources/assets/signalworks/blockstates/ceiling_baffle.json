@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "signalworks:block/ceiling_baffle",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "signalworks:block/ceiling_baffle",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "signalworks:block/ceiling_baffle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "signalworks:block/ceiling_baffle",
+      "y": 270
+    }
+  }
+}

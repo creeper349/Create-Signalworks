@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mcdev.signalworks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AcSamplingMixin", "HeightmapMixin", "MonitorUpdates", "MonitorEntityData", "ContainerMailMixin", "HopperMailMixin"],
+  "client": ["MonitorMinecraftAccess", "MonitorTransparencyMixin", "MonitorOptionsMixin", "MonitorProjectionMixin", "MonitorCameraAccess", "MonitorSkyMixin", "MonitorWires", "MonitorParticleMixin", "MonitorAmbientSoundMixin", "MonitorTerrainMixin",
+    "MonitorDhWorld", "MonitorDhTerrain", "MonitorJourneyMapWorld", "MonitorFogMixin"],
+  "injectors": {"defaultRequire": 1}
+}

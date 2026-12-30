@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CFC",
+    "IBI",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "signalworks:charger"
+    }
+  },
+  "result": {
+    "id": "signalworks:robot_dock",
+    "count": 1
+  }
+}

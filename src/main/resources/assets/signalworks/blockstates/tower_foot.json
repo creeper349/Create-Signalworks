@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "signalworks:block/tower_foot",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "signalworks:block/tower_foot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "signalworks:block/tower_foot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "signalworks:block/tower_foot",
+      "y": 270
+    }
+  }
+}

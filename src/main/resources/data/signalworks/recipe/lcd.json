@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "GGG",
+    "BCB",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "minecraft:tinted_glass"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "C": {
+      "item": "minecraft:redstone"
+    },
+    "F": {
+      "item": "signalworks:fiber_jack"
+    }
+  },
+  "result": {
+    "id": "signalworks:lcd",
+    "count": 1
+  }
+}

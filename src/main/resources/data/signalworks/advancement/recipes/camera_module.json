@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:tinted_glass"
+          }
+        ]
+      }
+    },
+    "unlocked": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "signalworks:camera_module"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_material",
+      "unlocked"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "signalworks:camera_module"
+    ]
+  }
+}

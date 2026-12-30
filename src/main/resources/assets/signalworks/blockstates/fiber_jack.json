@@ -1,0 +1,324 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "port_1": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_1",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_1": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_1": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_1": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_2": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_2",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_2": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_2": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_2": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_3": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_3",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_3": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_3": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_3": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_4": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_4",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_4": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_4": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_4": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_5": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_5",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_5": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_5": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_5": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_6": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_6",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_6": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_6": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_6": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_7": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_7",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_7": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_7",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_7": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_7",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_7": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_7",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "port_8": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_8",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "port_8": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_8",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "port_8": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_8",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "port_8": "true"
+      },
+      "apply": {
+        "model": "signalworks:block/fiber_jack_8",
+        "y": 270
+      }
+    }
+  ]
+}

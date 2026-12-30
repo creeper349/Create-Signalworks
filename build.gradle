@@ -1,0 +1,193 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.146'
+}
+
+version = '0.5.2'
+group = 'com.mcdev.signalworks'
+base { archivesName = 'signalworks' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def localMods = file('reference-mods')
+def referenceMods = providers.gradleProperty('referenceMods')
+        .orElse((localMods.exists() ? localMods : file('../../current_neoforge_mods')).absolutePath)
+
+sourceSets {
+    gameTest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+tasks.named('processGameTestResources') {
+    from('examples') { into 'examples' }
+}
+
+neoForge {
+    version = '21.1.249'
+    runs {
+        client { client() }
+        showcase {
+            client()
+            systemProperty 'signalworks.showcase', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+        }
+        lineQa {
+            client()
+            systemProperty 'signalworks.lineQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+
+        }
+        cableQa {
+            client()
+            systemProperty 'signalworks.cableQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+
+        }
+        ponderQa {
+            client()
+            systemProperty 'signalworks.ponderQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+
+        }
+        persistenceQa {
+            client()
+            systemProperty 'signalworks.persistenceQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+            systemProperty 'signalworks.room', providers.gradleProperty('room').orElse('Storage').get()
+        }
+        wirePerfQa {
+            client()
+            systemProperty 'signalworks.wirePerfQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+
+        }
+        wildQa {
+            client()
+            systemProperty 'signalworks.wildQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+            systemProperty 'signalworks.wildRadius', providers.gradleProperty('wildRadius').orElse('6').get()
+        }
+        duoQa {
+            client()
+            systemProperty 'signalworks.duoQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+            programArguments.addAll '--username', 'Hangar'
+        }
+        guestQa {
+            client()
+            systemProperty 'signalworks.guestQa', 'true'
+            programArguments.addAll '--width', providers.gradleProperty('guestWidth').orElse('1920').get(),
+                    '--height', providers.gradleProperty('guestHeight').orElse('1080').get()
+            programArguments.addAll '--username', 'Visitor'
+        }
+        exhibitionQa {
+            client()
+            systemProperty 'signalworks.exhibitionQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+            systemProperty 'signalworks.museum', providers.gradleProperty('museum').orElse('full').get()
+            systemProperty 'signalworks.tour', providers.gradleProperty('tour').orElse('overview').get()
+            programArguments.addAll '--username','Architect'
+        }
+        legacyQa {
+            client()
+            systemProperty 'signalworks.showcase', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+        }
+        cameraQa {
+            client()
+            systemProperty 'signalworks.cameraQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+        }
+        smartQa {
+            client()
+            systemProperty 'signalworks.smartQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+        }
+        industryQa {
+            client()
+            systemProperty 'signalworks.industryQa', 'true'
+            programArguments.addAll '--width', '1920', '--height', '1080'
+        }
+        visualQa {
+            client()
+            systemProperty 'signalworks.visualQa', 'true'
+            programArguments.addAll '--width', '1100', '--height', '650'
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gridLab {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'signalworks_grid'
+            systemProperty 'signalworks.gridLab', 'true'
+            systemProperty 'signalworks.cables', providers.gradleProperty('cabling').orElse('').get()
+            systemProperty 'signalworks.heaters', providers.gradleProperty('heaters').orElse('false').get()
+            systemProperty 'signalworks.sweep', providers.gradleProperty('sweep').orElse('false').get()
+            systemProperty 'signalworks.terrain', providers.gradleProperty('terrain').orElse('false').get()
+            systemProperty 'signalworks.factory', providers.gradleProperty('factory').orElse('false').get()
+            systemProperty 'signalworks.profile', providers.gradleProperty('profileGrid').orElse('false').get()
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'signalworks'
+        }
+        configureEach {
+            def testCase = providers.gradleProperty("testCase").orNull
+            gameDirectory = project.file(name == "gridLab" ? "run/gridLab/" + providers.gradleProperty("gridCase").orElse("trial").get() :
+                    (name == "gameTestServer" && testCase != null ? "run/tests/" + testCase : "run/${name}"))
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+    mods {
+        signalworks {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.gameTest
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://maven.blamejared.com'; content { includeGroup 'info.journeymap' } }
+}
+
+def embeddedCreateDir = layout.buildDirectory.dir('create-libraries')
+def exportCreateLibraries = tasks.register('exportCreateLibraries', Sync) {
+    from({zipTree(fileTree(dir: referenceMods.get(), include: ['create-*.jar']).singleFile)}) {
+        include 'META-INF/jarjar/*.jar'
+        eachFile { path = name }
+        includeEmptyDirs = false
+    }
+    into embeddedCreateDir
+}
+dependencies {
+    compileOnly files(fileTree(embeddedCreateDir) { include '*.jar' }).builtBy(exportCreateLibraries)
+    if (providers.gradleProperty('journeyMapApiJar').isPresent()) {
+        compileOnly files(providers.gradleProperty('journeyMapApiJar').get())
+    } else {
+        compileOnly('info.journeymap:journeymap-api-neoforge:2.0.0-1.21.1') { transitive = false }
+    }
+    if (providers.gradleProperty('journeyMapTestJar').isPresent()) {
+        runtimeOnly files(providers.gradleProperty('journeyMapTestJar').get())
+    }
+    compileOnly fileTree(dir: referenceMods.get(), include: ['create-*.jar', 'electroenergetics-*.jar'])
+    runtimeOnly fileTree(dir: referenceMods.get(), include: ['*.jar'])
+}
+
+// Isolated client lab only. Match the player's view distance to the configured monitor radius.
+tasks.named('runWildQa') {
+    def radius = providers.gradleProperty('wildRadius').orElse('6')
+    def target = layout.projectDirectory.file('run/wildQa/config/signalworks-server.toml')
+    doFirst {
+        def config = target.asFile
+        config.parentFile.mkdirs()
+        def contents = config.exists() ? config.getText('UTF-8') : ''
+        def key = "cameraRadius = ${radius.get().toInteger()}"
+        config.setText(contents.contains('cameraRadius =') ? contents.replaceFirst(/cameraRadius = \d+/,key) : contents + key + '\n', 'UTF-8')
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+apply from: 'tools/probe.gradle'

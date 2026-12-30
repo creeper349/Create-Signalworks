@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "GBG",
+    "SFS",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "signalworks:circuit_board"
+    },
+    "S": {
+      "item": "minecraft:hopper"
+    },
+    "F": {
+      "item": "signalworks:electric_furnace"
+    },
+    "C": {
+      "item": "signalworks:fiber_jack"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "result": {
+    "id": "signalworks:furnace_array",
+    "count": 1
+  }
+}

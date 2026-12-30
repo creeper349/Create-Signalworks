@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "P P",
+    "TAT",
+    " N "
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "P": {
+      "item": "signalworks:pin_insulator"
+    },
+    "A": {
+      "item": "minecraft:iron_bars"
+    },
+    "T": {
+      "item": "create:iron_sheet"
+    }
+  },
+  "result": {
+    "id": "signalworks:service_bracket",
+    "count": 2
+  }
+}

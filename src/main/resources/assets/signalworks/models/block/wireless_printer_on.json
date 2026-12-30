@@ -1,0 +1,631 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "textures": {
+    "shell": "signalworks:block/shell",
+    "polymer": "signalworks:block/polymer",
+    "rubber": "signalworks:block/rubber",
+    "particle": "signalworks:block/shell",
+    "front": "signalworks:block/printer_on",
+    "vents": "signalworks:block/vents",
+    "ports": "signalworks:block/terminals",
+    "tray": "signalworks:block/tray",
+    "pin": "signalworks:block/contact_pin",
+    "optic": "signalworks:block/contact_optic",
+    "mount": "signalworks:block/contact_mount"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        9,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#front",
+          "uv": [
+            0.0,
+            0.0,
+            14.0,
+            9.0
+          ]
+        },
+        "east": {
+          "texture": "#polymer",
+          "uv": [
+            1,
+            3,
+            14,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#ports",
+          "uv": [
+            1,
+            3,
+            15,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#polymer",
+          "uv": [
+            1,
+            3,
+            14,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#polymer",
+          "uv": [
+            1,
+            1,
+            15,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#polymer",
+          "uv": [
+            1,
+            1,
+            15,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        9,
+        3
+      ],
+      "to": [
+        14,
+        12,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#polymer",
+          "uv": [
+            2,
+            6,
+            14,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#polymer",
+          "uv": [
+            2,
+            6,
+            13,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#polymer",
+          "uv": [
+            2,
+            6,
+            14,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#polymer",
+          "uv": [
+            2,
+            6,
+            13,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#vents",
+          "uv": [
+            2,
+            2,
+            14,
+            13
+          ]
+        },
+        "down": {
+          "texture": "#polymer",
+          "uv": [
+            2,
+            2,
+            14,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        3,
+        0
+      ],
+      "to": [
+        13,
+        5,
+        4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shell",
+          "uv": [
+            3,
+            7,
+            13,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#shell",
+          "uv": [
+            6,
+            7,
+            10,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#shell",
+          "uv": [
+            3,
+            7,
+            13,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#shell",
+          "uv": [
+            6,
+            7,
+            10,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#tray",
+          "uv": [
+            0.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "down": {
+          "texture": "#shell",
+          "uv": [
+            3,
+            6,
+            13,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        14
+      ],
+      "to": [
+        14,
+        8.5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shell",
+          "uv": [
+            2,
+            4,
+            14,
+            10.5
+          ]
+        },
+        "east": {
+          "texture": "#shell",
+          "uv": [
+            7,
+            4,
+            9,
+            10.5
+          ]
+        },
+        "south": {
+          "texture": "#ports",
+          "uv": [
+            2,
+            4,
+            14,
+            10.5
+          ]
+        },
+        "west": {
+          "texture": "#shell",
+          "uv": [
+            7,
+            4,
+            9,
+            10.5
+          ]
+        },
+        "up": {
+          "texture": "#shell",
+          "uv": [
+            2,
+            7,
+            14,
+            9
+          ]
+        },
+        "down": {
+          "texture": "#shell",
+          "uv": [
+            2,
+            7,
+            14,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        4,
+        14.849999999999998
+      ],
+      "to": [
+        5.5,
+        6,
+        16.15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9.0,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.3,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#pin",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.3,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9.0,
+            8.3
+          ]
+        },
+        "down": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9.0,
+            8.3
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        4,
+        14.849999999999998
+      ],
+      "to": [
+        12.5,
+        6,
+        16.15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9.0,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.3,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#pin",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.3,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9.0,
+            8.3
+          ]
+        },
+        "down": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9.0,
+            8.3
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        6.1,
+        14.849999999999998
+      ],
+      "to": [
+        4,
+        8.1,
+        16.15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9,
+            9.0
+          ]
+        },
+        "east": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.3,
+            9.0
+          ]
+        },
+        "south": {
+          "texture": "#optic",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            8.3,
+            9.0
+          ]
+        },
+        "up": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9,
+            8.3
+          ]
+        },
+        "down": {
+          "texture": "#mount",
+          "uv": [
+            7,
+            7,
+            9,
+            8.3
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        12,
+        11
+      ],
+      "to": [
+        13,
+        13,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ports",
+          "uv": [
+            6,
+            7,
+            9,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#ports",
+          "uv": [
+            6,
+            7,
+            9,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#ports",
+          "uv": [
+            6,
+            7,
+            9,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#ports",
+          "uv": [
+            6,
+            7,
+            9,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#ports",
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ]
+        },
+        "down": {
+          "texture": "#ports",
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        13,
+        12
+      ],
+      "to": [
+        12,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rubber",
+          "uv": [
+            7,
+            6,
+            8,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#rubber",
+          "uv": [
+            7,
+            6,
+            8,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#rubber",
+          "uv": [
+            7,
+            6,
+            8,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#rubber",
+          "uv": [
+            7,
+            6,
+            8,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#rubber",
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#rubber",
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

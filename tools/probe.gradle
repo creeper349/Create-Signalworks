@@ -1,0 +1,23 @@
+import groovy.json.JsonOutput
+
+// A small observer mod drives the ordinary UI of the packaged client.
+sourceSets {
+    probe {
+        compileClasspath += sourceSets.main.compileClasspath
+    }
+}
+tasks.register('prepareProbes') {
+    dependsOn 'jar', 'gameTestClasses', 'probeClasses', 'prepareDuoQaRun', 'prepareGuestQaRun'
+    doLast {
+        def host = tasks.named('runDuoQa').get()
+        def main = sourceSets.main.output.files + sourceSets.gameTest.output.files
+        def launch = [
+            java: host.javaLauncher.get().executablePath.asFile.absolutePath,
+            cp: sourceSets.main.runtimeClasspath.files.findAll { !main.contains(it) }.collect { it.absolutePath },
+            main: main.collect { it.absolutePath },
+            probe: sourceSets.probe.output.files.collect { it.absolutePath },
+            artifact: tasks.named('jar').get().archiveFile.get().asFile.absolutePath
+        ]
+        file('build/moddev/probes.json').setText(JsonOutput.prettyPrint(JsonOutput.toJson(launch)), 'UTF-8')
+    }
+}
